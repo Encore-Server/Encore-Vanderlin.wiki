@@ -1,7 +1,7 @@
 # Installation
 <hr>
 ## Step One : Git
-Go [here](https://git-scm.com/install/) and download what version you need.
+Go to ( https://git-scm.com/install/ ) and download what version you need.
 Leave all settings to default when installing, if you're not sure what things do.
 
 ## Step Two : Register on Github
@@ -18,7 +18,7 @@ Next, enter the following command with "YOUR EMAIL" replaced with.. your email.
 (If you want a private email, read (this)[https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address])
 
 ## Step Four : TortoiseGit
-Go (here)[https://tortoisegit.org/].
+Go to: ( https://tortoisegit.org/ ).
 Install the latest stable release in either 32 bit or 64 bit depending on your system.
 When installing, make sure to select **OpenSSH** instead of **TortoisePLink**
 
