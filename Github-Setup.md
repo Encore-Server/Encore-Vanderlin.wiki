@@ -1,7 +1,7 @@
 # Installation
 <hr>
 ## Step One : Git
-Go (here)[https://git-scm.com/install/] and download what version you need.
+Go [here](https://git-scm.com/install/) and download what version you need.
 Leave all settings to default when installing, if you're not sure what things do.
 
 ## Step Two : Register on Github
